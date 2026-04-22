@@ -1,0 +1,1 @@
+Cynria is the imaginary daughter of [[Cyness]] and the purported betrothed of [[Howard Ells]] in the Quest: [[A Man and His Dog]]. She is said to live in [[Elivel]] and is quite wealthy.

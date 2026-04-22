@@ -1,0 +1,1 @@
+The seamaps are a set of maps that lead to [[The New World]]. They were drawn by explorers on behalf of [[Arbiter Reeve]]
